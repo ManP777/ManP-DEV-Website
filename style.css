@@ -1,0 +1,138 @@
+
+body {
+  background-color: #04060b;
+  color: #9aa6b8;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  color: #dfe5ee;
+}
+
+a {
+  color: #5aa2ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.center {
+  text-align: center;
+}
+
+
+.blue {
+  color: #3b8cff;
+  text-shadow: 0 0 20px #3b8cff;
+}
+
+
+.menu {
+  text-align: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #17223a;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: bold;
+  color: #dfe5ee;
+  margin: 10px 0;
+}
+
+.menu a {
+  margin: 0 12px;
+}
+
+
+.logo {
+  width: 380px;
+  max-width: 100%;
+  mix-blend-mode: screen; 
+
+  
+  -webkit-mask-image: radial-gradient(circle, black 58%, transparent 74%);
+  mask-image: radial-gradient(circle, black 58%, transparent 74%);
+}
+
+
+.box {
+  background-color: #0a0f1c;
+  border: 1px solid #17223a;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+
+.button {
+  display: inline-block;
+  background-color: #1b63ee;
+  color: white;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #2f77ff;
+  text-decoration: none;
+}
+
+
+.badge {
+  display: inline-block;
+  border: 1px solid #3b8cff;
+  border-radius: 20px;
+  padding: 6px 16px;
+  color: #5aa2ff;
+}
+
+.price {
+  color: #3b8cff;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+
+label {
+  display: block;
+  color: #dfe5ee;
+  margin-top: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  box-sizing: border-box; /* keeps the box from growing past 100% */
+  padding: 12px;
+  margin-top: 6px;
+  background-color: #04060b;
+  color: #dfe5ee;
+  border: 1px solid #2a3a58;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+
+.footer {
+  text-align: center;
+  border-top: 1px solid #17223a;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 15px;
+}
