@@ -23,18 +23,21 @@
       <p>Tell us about your project. Your first consultation is free.</p>
     </div>
 
-    <!-- This form does not send anything yet. We need backend code for that. -->
-    <form class="box">
+    <!-- This form sends messages to your email through Web3Forms -->
+    <form class="box" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="bdc31d27-f9bf-40a6-b98b-c19fea0dbbf1">
+      <input type="hidden" name="subject" value="New message from the MANP DEV website">
+
       <label for="name">Name</label>
-      <input type="text" id="name">
+      <input type="text" id="name" name="name" required>
 
       <label for="email">Email</label>
-      <input type="email" id="email">
+      <input type="email" id="email" name="email" required>
 
       <label for="message">What do you need?</label>
-      <textarea id="message" rows="5"></textarea>
+      <textarea id="message" name="message" rows="5" required></textarea>
 
-      <p><button type="button" class="button">Send message</button></p>
+      <p><button type="submit" class="button">Send message</button></p>
     </form>
 
     <div class="center">
